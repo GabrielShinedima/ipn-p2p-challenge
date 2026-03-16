@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "testing_db_login",
+    "slug": "testing_db_login",
+    "web": {
+      "bundler": "webpack"
+    }
+  }
+}
